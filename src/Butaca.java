@@ -6,7 +6,6 @@ public class Butaca {
     public Butaca(int fila, int numero, boolean ocupada) {
         this.fila = fila;
         this.numero = numero;
-        ocupada = true;
         this.ocupada = ocupada;
     }
 
