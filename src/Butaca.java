@@ -9,6 +9,18 @@ public class Butaca {
         this.ocupada = ocupada;
     }
 
+    public int getFila() {
+        return fila;
+    }
+
+    public int getNumero() {
+        return numero;
+    }
+
+    public boolean isOcupada() {
+        return ocupada;
+    }
+
     @Override
     public String toString() {
         String s = "";
